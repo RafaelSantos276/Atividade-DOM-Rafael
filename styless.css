@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Página com CSS Interno</title>
+    <style>
+        /* CSS interno conforme as instruções */
+        body {
+            background-color: #f4f4f4; /* Cor de fundo clara (cinza claro) */
+            font-family: Arial, sans-serif; /* Fonte padrão para melhor legibilidade */
+            margin: 20px; /* Margem externa para espaçamento */
+        }
+
+        h1 {
+            color: blue; /* Cor do título h1 alterada para azul */
+        }
+
+        h2 {
+              text-align: center; /* Centraliza o subtítulo h2 */
+        }
+
+        p {
+            color: gray; /* Cor do parágrafo p alterada para cinza */
+        }
+
+        /* Para itens de lista (ul ou ol) em negrito */
+        ul li,
+        ol li {
+            font-weight: bold;
+        }
+
+        /* Estilos para a imagem <img> */
+        img {
+            max-width: 400px; /* Ajusta o tamanho máximo para não ficar muito grande (responsivo) */
+            height: auto; /* Mantém a proporção da imagem */
+            border-radius: 15px; /* Borda arredondada */
+            display: block; /* Centraliza a imagem se necessário */
+            margin: 20px auto; /* Centraliza horizontalmente com margem */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra sutil opcional para melhor visual */
+        }
+           </style>
+</head>
+<body>
+    <h1>Título Principal</h1>
+    <h2>Subtítulo Centralizado</h2>
+    <p>Este é um parágrafo em cinza. Aqui vai algum texto de exemplo para demonstrar o estilo.</p>
+    
+    <ul>
+        <li>Item 1 da lista em negrito</li>
+        <li>Item 2 da lista em negrito</li>
+        <li>Item 3 da lista em negrito</li>
+    </ul>
+    
+    <img src="https://via.placeholder.com/400x300?text=Exemplo+de+Imagem" alt="Exemplo de imagem com borda arredondada">
+    
+    <p>Outro parágrafo em cinza após a imagem.</p>
+</body>
+</html>
